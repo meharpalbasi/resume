@@ -82,6 +82,9 @@ export const RESUME_DATA = {
   skills: [
     "Python",
     "SQL",
+    "dbt",
+    "Terraform",
+    "Spark",
     "React/Next.js/Remix",
     "Power BI",
     "Tableau",
@@ -90,13 +93,23 @@ export const RESUME_DATA = {
   ],
   projects: [
     {
-      title: 'UK Data Analyst Jobs',
+      title: 'UK Data Jobs',
       techStack: ['Side Project', 'Next.js', 'TypeScript'],
-      description: 'A Job Board for Data Analyst Jobs in the UK',
+      description: 'A Job Board for Data Jobs in the UK',
       logo: EvercastLogo,
       link: {
-        label: 'ukdataanalystjobs.com',
-        href: 'https://www.ukdataanalyst.com',
+        label: 'ukdatajobs.com',
+        href: 'https://ukdatajobs.com',
+      },
+    },
+    {
+      title: 'FPL Analyst',
+      techStack: ['Side Project', 'Next.js', 'dbt', 'TypeScript'],
+      description: 'Fantasy Premier League analytics platform with expected points models and player insights',
+      logo: EvercastLogo,
+      link: {
+        label: 'fplanaly.st',
+        href: 'https://fplanaly.st',
       },
     },
     {
