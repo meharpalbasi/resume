@@ -94,7 +94,7 @@ export const RESUME_DATA = {
   projects: [
     {
       title: 'UK Data Jobs',
-      techStack: ['Side Project', 'Jobboardly'],
+      techStack: ['Side Project', 'Next.js', 'TypeScript'],
       description: 'A Job Board for Data Jobs in the UK',
       logo: EvercastLogo,
       link: {
