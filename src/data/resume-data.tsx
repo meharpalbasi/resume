@@ -25,14 +25,14 @@ export const RESUME_DATA = {
   location: "London, England",
   locationLink: "https://www.google.co.uk/maps/place/London",
   about:
-    "Detail-oriented Data Analyst dedicated to building high-quality data solutions.",
+    "Data Analyst building analytics products and modern data pipelines.",
   summary:
-    "As a Data Analyst, I specialize in creating high-quality data solutions and turning complex data into actionable insights that drive business growth. ",
+    "Data Analyst transitioning into data engineering, with hands-on projects across dbt, FastAPI, Next.js, Terraform, and Spark. I build data products that turn raw operational data into reliable, user-facing insight.",
   avatarUrl: "https://avatars.githubusercontent.com/meharpalbasi",
   personalWebsiteUrl: "www.meharpalbasi.com",
   contact: {
     email: "meharpalbasi45@gmail.com",
-    tel: "+447957299101",
+    tel: "",
     social: [
       {
         name: "GitHub",
@@ -93,9 +93,29 @@ export const RESUME_DATA = {
   ],
   projects: [
     {
+      title: 'Transfer Trivia',
+      techStack: ['React Native', 'Expo', 'Supabase', 'TypeScript'],
+      description: 'Premier League daily game for guessing player transfers, backed by a structured transfer dataset and mobile-first UX.',
+      logo: EvercastLogo,
+      link: {
+        label: 'github.com',
+        href: 'https://github.com/meharpalbasi/transfer_App',
+      },
+    },
+    {
+      title: 'Predict Markets',
+      techStack: ['Next.js', 'FastAPI', 'SQLite', 'Prediction Markets'],
+      description: 'Football prediction-market intelligence app tracking Polymarket and Kalshi prices, consensus, price movement, and arbitrage signals.',
+      logo: EvercastLogo,
+      link: {
+        label: 'predictmarkets.io',
+        href: 'https://predictmarkets.io',
+      },
+    },
+    {
       title: 'UK Data Jobs',
       techStack: ['Side Project', 'Next.js', 'TypeScript'],
-      description: 'A Job Board for Data Jobs in the UK',
+      description: 'A UK job board focused on data analyst, analytics engineer, data engineer, and data science roles.',
       logo: EvercastLogo,
       link: {
         label: 'ukdatajobs.com',
