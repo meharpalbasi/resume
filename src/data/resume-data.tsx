@@ -25,9 +25,9 @@ export const RESUME_DATA = {
   location: "London, England",
   locationLink: "https://www.google.co.uk/maps/place/London",
   about:
-    "Data Analyst building analytics products and modern data pipelines.",
+    "Data analyst building analytics products and modern data pipelines.",
   summary:
-    "Data Analyst transitioning into data engineering, with hands-on projects across dbt, FastAPI, Next.js, Terraform, and Spark. I build data products that turn raw operational data into reliable, user-facing insight.",
+    "Data analyst transitioning into data engineering, with hands-on projects across dbt, FastAPI, Next.js, Terraform, and Spark. I build data products that turn raw operational data into reliable, user-facing insight.",
   avatarUrl: "https://avatars.githubusercontent.com/meharpalbasi",
   personalWebsiteUrl: "www.meharpalbasi.com",
   contact: {
@@ -125,7 +125,7 @@ export const RESUME_DATA = {
     {
       title: 'FPL Analyst',
       techStack: ['Side Project', 'Next.js', 'dbt', 'TypeScript'],
-      description: 'Fantasy Premier League analytics platform with expected points models and player insights',
+      description: 'Fantasy Premier League analytics platform powered by dbt models, expected-points views, player trends, fixture analysis, and data-quality checks.',
       logo: EvercastLogo,
       link: {
         label: 'fplanaly.st',
@@ -135,7 +135,7 @@ export const RESUME_DATA = {
     {
       title: 'Premier League Overs and Unders',
       techStack: ['Side Project', 'Next.js', 'Prisma', 'Auth.js', 'SQLite'],
-      description: 'An app that allows users to bet on the outcome of the Premier League player props,',
+      description: 'Premier League player-props game with auth, SQLite persistence, and weekly prediction workflows.',
       logo: EvercastLogo,
       link: {
         label: 'github.com',
@@ -145,7 +145,7 @@ export const RESUME_DATA = {
     {
       title: 'FPL Analyzer',
       techStack: ['Side Project', 'Next.js'],
-      description: 'An app that allows users to bet on the outcome of the Premier League,',
+      description: 'Fantasy Premier League web app for comparing players, fixtures, differentials, and team-planning signals.',
       logo: EvercastLogo,
       link: {
         label: 'Vercel',
@@ -155,7 +155,7 @@ export const RESUME_DATA = {
     {
       title: 'FPL Player and Team Dashboard',
       techStack: ['Side Project', 'Next.js'],
-      description: 'A dashboard that allows users to viewstats of players and teams in FPL',
+      description: 'Dashboard for exploring Fantasy Premier League player and team statistics across positions and clubs.',
       logo: EvercastLogo,
       link: {
         label: 'Vercel',
@@ -165,7 +165,7 @@ export const RESUME_DATA = {
     {
       title: 'FPL Price Change Bot',
       techStack: ['Side Project', 'Python', 'Telegram API','Railway'],
-      description: 'A telegram bot that sends you the price changes of FPL players daily',
+      description: 'Telegram bot that sends daily Fantasy Premier League price-change alerts from an automated Python pipeline.',
       logo: EvercastLogo,
       link: {
         label: 'Telegram',
