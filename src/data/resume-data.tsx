@@ -1,22 +1,4 @@
-import {
-  AmbitLogo,
-  BarepapersLogo,
-  BimLogo,
-  CDGOLogo,
-  ClevertechLogo,
-  ConsultlyLogo,
-  EvercastLogo,
-  Howdy,
-  JarockiMeLogo,
-  JojoMobileLogo,
-  Minimal,
-  MobileVikingsLogo,
-  MonitoLogo,
-  NSNLogo,
-  ParabolLogo,
-  TastyCloudLogo,
-  YearProgressLogo,
-} from "@/images/logos";
+import { ConsultlyLogo, ParabolLogo } from "@/images/logos";
 import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
 
 export const RESUME_DATA = {
@@ -25,11 +7,11 @@ export const RESUME_DATA = {
   location: "London, England",
   locationLink: "https://www.google.co.uk/maps/place/London",
   about:
-    "Data analyst building analytics products and modern data pipelines.",
+    "Data engineer building analytics products and modern data pipelines.",
   summary:
-    "Data analyst transitioning into data engineering, with hands-on projects across dbt, FastAPI, Next.js, Terraform, and Spark. I build data products that turn raw operational data into reliable, user-facing insight.",
+    "Data engineer with a background in data analysis and hands-on projects across dbt, FastAPI, Next.js, Terraform, and Spark. I build data products that turn raw operational data into reliable, user-facing insight.",
   avatarUrl: "https://avatars.githubusercontent.com/meharpalbasi",
-  personalWebsiteUrl: "www.meharpalbasi.com",
+  personalWebsiteUrl: "https://www.meharpalbasi.com",
   contact: {
     email: "meharpalbasi45@gmail.com",
     tel: "",
@@ -57,13 +39,22 @@ export const RESUME_DATA = {
   ],
   work: [
     {
+      company: "Compare the Market",
+      link: "https://www.comparethemarket.com",
+      badges: [],
+      title: "Data Engineer",
+      start: "Jun 2025",
+      end: null,
+      description: "",
+    },
+    {
       company: "LHV Bank",
       link: "https://lhv.com",
       badges: ["London"],
       title: "Data Analyst",
       logo: ConsultlyLogo,
-      start: "2023",
-      end: null,
+      start: "Feb 2023",
+      end: "Jun 2025",
       description:
         "Banking Services Data Analyst. Technologies: Python, SQL, Power BI, Tableau, AWS Cloud",
     },
@@ -73,8 +64,8 @@ export const RESUME_DATA = {
       badges: ["London"],
       title: "Insights Analyst",
       logo: ParabolLogo,
-      start: "2021",
-      end: "2023",
+      start: "Jan 2022",
+      end: "Feb 2023",
       description:
         "Created and Presented impactful client reports. Technologies: SQL, Databases",
     },
@@ -93,148 +84,123 @@ export const RESUME_DATA = {
   ],
   projects: [
     {
-      title: 'UK Data Jobs',
-      techStack: ['Side Project', 'Next.js', 'TypeScript'],
-      description: 'A UK job board focused on data analyst, analytics engineer, data engineer, and data science roles.',
-      logo: EvercastLogo,
-      link: {
-        label: 'ukdatajobs.com',
-        href: 'https://ukdatajobs.com',
-      },
-    },
-    {
-      title: 'FPL Analyst',
-      techStack: ['Side Project', 'Next.js', 'dbt', 'TypeScript'],
-      description: 'Fantasy Premier League analytics platform powered by dbt models, expected-points views, player trends, fixture analysis, and data-quality checks.',
-      logo: EvercastLogo,
-      link: {
-        label: 'fplanaly.st',
-        href: 'https://fplanaly.st',
-      },
-    },
-    {
-      title: 'FPL Price Change Bot',
-      techStack: ['Side Project', 'Python', 'Telegram API','Railway'],
-      description: 'Telegram bot that sends daily Fantasy Premier League price-change alerts from an automated Python pipeline.',
-      logo: EvercastLogo,
-      link: {
-        label: 'Telegram',
-        href: 'https://web.telegram.org/a/#-1002392242605',
-      },
-    },
-    {
-      title: 'Resume.me',
-      techStack: ['Side Project', 'Next.js', 'TypeScript'],
-      description: 'My Resume which you can access on the website you are currently on, built with Next.js.',
-      logo: JarockiMeLogo,
-      link: {
-        label: 'meharpalbasi.fyi',
-        href: 'https://www.meharpalbasi.fyi',
-      },
-    },
-    {
-      title: 'meharpalbasi.com',
-      techStack: ['Side Project', 'Next.js', 'Notion API'],
-      description: 'The Website you are currently on, built with Next.js',
-      logo: Minimal,
-      link: {
-        label: 'meharpalbasi.com',
-        href: 'https://www.meharpalbasi.com',
-      },
-    },
-    {
-      title: 'NFL Interception Model',
-      techStack: ['Python', 'DataScience', 'SKLearn', 'Data Science'],
-      description: "In this project I use the NFL's play by play data to calculate which Quarterbacks under-performed vs over-performed their expected amount of interceptions. In this model I use a logistic regression, random forest and an XGBOOST model; calculating subsequent Brier scores.",
-      logo: EvercastLogo,
-      link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/interception_modelling',
-      },
-    },
-    {
-      title: 'NFL Rush Yards Overexpected Model',
-      techStack: ['Python', 'DataScience', 'SKLearn', 'Data Science'],
-      description: "In this project I use the NFL's play by play data to calculate which Running Backs over-performed their expected amount of rushing yards. In this model I use a XGBOOST model.",
-      logo: EvercastLogo,
-      link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/rushyardsoverexpected',
-      },
-    },
-    {
-      title: 'NBA Line Up Analyzer',
-      techStack: ['Side Project', 'Python', 'Streamlit'],
-      description: 'Application that breaks down advanced analytics of all NBA lineups from the 2023-2024 season',
-      logo: EvercastLogo,
-      link: {
-        label: 'streamlit.io',
-        href: 'https://nbalineupanalyzer.streamlit.app',
-      },
-    },
-    {
-      title: 'Who\'s the best Kicker in the NFL?',
-      techStack: ['Python', 'DataScience', 'SKLearn', 'Data Science'],
-      description: "In this project I use the NFL's play by play data to calculate which Kicker over-performed their expected amount of Field Goals. In this model I use a random forest model. P.S It's Chris Boswell",
-      logo: EvercastLogo,
-      link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/Kicking-Over-Expected',
-      },
-    },
-    {
-      title: 'S&P500 Analyzer',
-      techStack: [
-        'Streamlit',
-        'Python',
-        'Yahoo Finance API',
-      ],
+      title: "UK AI Jobs",
+      techStack: ["Next.js", "TypeScript", "PostgreSQL", "LLM enrichment"],
       description:
-        'In this Streamlit program I visualize the top gainers and losers of the S&P500 within a chosen timeframe.',
-      logo: EvercastLogo,
+        "A UK job board for AI, ML and LLM roles. Collects from job boards and company career pages every six hours, classifies each role with an LLM, and sells a paid tier.",
       link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/equity-dashboard',
+        label: "ukaijobs.co.uk",
+        href: "https://ukaijobs.co.uk",
       },
     },
     {
-      title: 'NFL Quarterback Through the Seasons',
-      techStack: ['Python', 'Streamlit'],
-      description: 'In this streamlit application I use the NFL play by play data to visualize NFL Quarterbacks cumulative Passing Yards, Touchdowns and Interceptions through the weeks.',
-      logo: EvercastLogo,
+      title: "Closing 5",
+      techStack: ["Python", "Next.js", "RAPM", "Data pipelines"],
+      description:
+        "Ten seasons of NBA lineup analytics, built on possessions reconstructed from play-by-play. Its impact metric, IPM, had the lowest error in all 17 held-out tests.",
       link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/NFL-Quarterback-App',
+        label: "closingfive.com",
+        href: "https://closingfive.com",
       },
     },
     {
-      title: 'FBREF Scraper',
-      techStack: ['Python', 'Airflow'],
-      description: 'Scrapes, combines and cleans data from FBREFs top 5 leagues and schedules it to a Postgres Database',
-      logo: EvercastLogo,
+      title: "Field Theory",
+      techStack: ["Python", "Polars", "DuckDB", "FastAPI", "Next.js"],
+      description:
+        "NFL analytics for every season since 1999: EPA, win probability, player WAR, team ratings, season simulations, and game predictions with a public backtest.",
       link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/Football_Reference_Scraper_And_Cleaner/tree/main',
+        label: "fieldtheorystats.com",
+        href: "https://fieldtheorystats.com",
       },
     },
     {
-      title: 'Compare your portfolio to the S&P500',
-      techStack: ['Python', 'Streamlit'],
-      description: 'A Streamlit application that allows you to compare your portfolio to the S&P500, with risk and return analysis',
-      logo: EvercastLogo,
+      title: "FPL Analyst",
+      techStack: ["Next.js", "Python", "dbt", "DuckDB", "Cloudflare"],
+      description:
+        "Fantasy Premier League analytics: expected points, squad analysis and price predictions. A dbt pipeline runs twice a day, and forecasts are graded in public.",
       link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/Portfolio-Analysis',
+        label: "fplanaly.st",
+        href: "https://fplanaly.st",
       },
     },
     {
-      title: 'FPL User Analysis',
-      techStack: ['Side Project', 'Python', 'Streamlit'],
-      description: 'Application that shows you your FPL team performance and how you compare to the average FPL user as well as history',
-      logo: EvercastLogo,
+      title: "UK Data Jobs",
+      techStack: ["Next.js", "TypeScript"],
+      description:
+        "A UK job board focused on data analyst, analytics engineer, data engineer, and data science roles.",
       link: {
-        label: 'streamlit.io',
-        href: 'https://fpluser.streamlit.app',
+        label: "ukdatajobs.com",
+        href: "https://ukdatajobs.com",
+      },
+    },
+    {
+      title: "Liverpool FC Analytics",
+      techStack: ["Python", "R", "Web scraping"],
+      description:
+        "A match data pipeline that scrapes, models and charts every Liverpool game, from expected threat to pass networks. Posted on X as @LFCAnalytic.",
+      link: {
+        label: "@LFCAnalytic",
+        href: "https://x.com/LFCAnalytic",
+      },
+    },
+    {
+      title: "NFL Interception Model",
+      techStack: ["Python", "scikit-learn", "XGBoost"],
+      description:
+        "Models expected interceptions from NFL play-by-play data with logistic regression, random forest and XGBoost, compared by Brier score.",
+      link: {
+        label: "github.com",
+        href: "https://github.com/meharpalbasi/interception_modelling",
+      },
+    },
+    {
+      title: "NFL Rushing Yards Over Expected",
+      techStack: ["Python", "XGBoost"],
+      description:
+        "Estimates expected rushing yards from NFL play-by-play data to find the running backs who beat them.",
+      link: {
+        label: "github.com",
+        href: "https://github.com/meharpalbasi/rushyardsoverexpected",
+      },
+    },
+    {
+      title: "NFL Kicking Over Expected",
+      techStack: ["Python", "Random Forest"],
+      description:
+        "Measures field-goal difficulty and ranks kickers against it with a random forest model. P.S. It's Chris Boswell.",
+      link: {
+        label: "github.com",
+        href: "https://github.com/meharpalbasi/Kicking-Over-Expected",
+      },
+    },
+    {
+      title: "FBref Data Pipeline",
+      techStack: ["Python", "Airflow", "PostgreSQL"],
+      description:
+        "Scrapes, combines and cleans FBref data for the top five leagues and loads it into Postgres on a schedule.",
+      link: {
+        label: "github.com",
+        href: "https://github.com/meharpalbasi/Football_Reference_Scraper_And_Cleaner",
+      },
+    },
+    {
+      title: "Portfolio Analysis",
+      techStack: ["Python", "Streamlit"],
+      description:
+        "Compares a personal portfolio with the S&P 500 through risk and return analysis.",
+      link: {
+        label: "github.com",
+        href: "https://github.com/meharpalbasi/Portfolio-Analysis",
+      },
+    },
+    {
+      title: "meharpalbasi.com",
+      techStack: ["Next.js", "Notion API", "Cloudflare"],
+      description:
+        "My personal website, with notes written in Notion.",
+      link: {
+        label: "meharpalbasi.com",
+        href: "https://www.meharpalbasi.com",
       },
     },
   ],
