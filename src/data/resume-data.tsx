@@ -93,26 +93,6 @@ export const RESUME_DATA = {
   ],
   projects: [
     {
-      title: 'Transfer Trivia',
-      techStack: ['React Native', 'Expo', 'Supabase', 'TypeScript'],
-      description: 'Premier League daily game for guessing player transfers, backed by a structured transfer dataset and mobile-first UX.',
-      logo: EvercastLogo,
-      link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/transfer_App',
-      },
-    },
-    {
-      title: 'Predict Markets',
-      techStack: ['Next.js', 'FastAPI', 'SQLite', 'Prediction Markets'],
-      description: 'Football prediction-market intelligence app tracking Polymarket and Kalshi prices, consensus, price movement, and arbitrage signals.',
-      logo: EvercastLogo,
-      link: {
-        label: 'predictmarkets.io',
-        href: 'https://predictmarkets.io',
-      },
-    },
-    {
       title: 'UK Data Jobs',
       techStack: ['Side Project', 'Next.js', 'TypeScript'],
       description: 'A UK job board focused on data analyst, analytics engineer, data engineer, and data science roles.',
@@ -130,36 +110,6 @@ export const RESUME_DATA = {
       link: {
         label: 'fplanaly.st',
         href: 'https://fplanaly.st',
-      },
-    },
-    {
-      title: 'Premier League Overs and Unders',
-      techStack: ['Side Project', 'Next.js', 'Prisma', 'Auth.js', 'SQLite'],
-      description: 'Premier League player-props game with auth, SQLite persistence, and weekly prediction workflows.',
-      logo: EvercastLogo,
-      link: {
-        label: 'github.com',
-        href: 'https://github.com/meharpalbasi/premier_league_predictor',
-      },
-    },
-    {
-      title: 'FPL Analyzer',
-      techStack: ['Side Project', 'Next.js'],
-      description: 'Fantasy Premier League web app for comparing players, fixtures, differentials, and team-planning signals.',
-      logo: EvercastLogo,
-      link: {
-        label: 'Vercel',
-        href: 'https://fpl-app-khaki.vercel.app',
-      },
-    },
-    {
-      title: 'FPL Player and Team Dashboard',
-      techStack: ['Side Project', 'Next.js'],
-      description: 'Dashboard for exploring Fantasy Premier League player and team statistics across positions and clubs.',
-      logo: EvercastLogo,
-      link: {
-        label: 'Vercel',
-        href: 'https://fps-player-app.vercel.app',
       },
     },
     {
@@ -189,7 +139,7 @@ export const RESUME_DATA = {
       logo: Minimal,
       link: {
         label: 'meharpalbasi.com',
-        href: 'meharpalbasi.com',
+        href: 'https://www.meharpalbasi.com',
       },
     },
     {
