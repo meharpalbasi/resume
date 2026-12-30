@@ -131,9 +131,11 @@ export default function Page() {
                     {work.title}
                   </h4>
                 </CardHeader>
-                <CardContent className="mt-2 text-xs print:text-[10px]">
-                  {work.description}
-                </CardContent>
+                {work.description ? (
+                  <CardContent className="mt-2 text-xs print:text-[10px]">
+                    {work.description}
+                  </CardContent>
+                ) : null}
               </Card>
             );
           })}

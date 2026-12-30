@@ -7,9 +7,9 @@ export const RESUME_DATA = {
   location: "London, England",
   locationLink: "https://www.google.co.uk/maps/place/London",
   about:
-    "Data analyst building analytics products and modern data pipelines.",
+    "Data engineer building analytics products and modern data pipelines.",
   summary:
-    "Data analyst transitioning into data engineering, with hands-on projects across dbt, FastAPI, Next.js, Terraform, and Spark. I build data products that turn raw operational data into reliable, user-facing insight.",
+    "Data engineer with a background in data analysis and hands-on projects across dbt, FastAPI, Next.js, Terraform, and Spark. I build data products that turn raw operational data into reliable, user-facing insight.",
   avatarUrl: "https://avatars.githubusercontent.com/meharpalbasi",
   personalWebsiteUrl: "https://www.meharpalbasi.com",
   contact: {
@@ -39,13 +39,22 @@ export const RESUME_DATA = {
   ],
   work: [
     {
+      company: "Compare the Market",
+      link: "https://www.comparethemarket.com",
+      badges: [],
+      title: "Data Engineer",
+      start: "Jun 2025",
+      end: null,
+      description: "",
+    },
+    {
       company: "LHV Bank",
       link: "https://lhv.com",
       badges: ["London"],
       title: "Data Analyst",
       logo: ConsultlyLogo,
-      start: "2023",
-      end: null,
+      start: "Feb 2023",
+      end: "Jun 2025",
       description:
         "Banking Services Data Analyst. Technologies: Python, SQL, Power BI, Tableau, AWS Cloud",
     },
@@ -55,8 +64,8 @@ export const RESUME_DATA = {
       badges: ["London"],
       title: "Insights Analyst",
       logo: ParabolLogo,
-      start: "2021",
-      end: "2023",
+      start: "Jan 2022",
+      end: "Feb 2023",
       description:
         "Created and Presented impactful client reports. Technologies: SQL, Databases",
     },
@@ -128,30 +137,10 @@ export const RESUME_DATA = {
       title: "Liverpool FC Analytics",
       techStack: ["Python", "R", "Web scraping"],
       description:
-        "A match data pipeline that scrapes, models and charts every Liverpool game, from expected threat to pass networks, for posting on X.",
+        "A match data pipeline that scrapes, models and charts every Liverpool game, from expected threat to pass networks. Posted on X as @LFCAnalytic.",
       link: {
-        label: "x.com/LFCAnalytic",
+        label: "@LFCAnalytic",
         href: "https://x.com/LFCAnalytic",
-      },
-    },
-    {
-      title: "Londonle",
-      techStack: ["Swift", "SwiftUI", "TfL Open Data"],
-      description:
-        "Five daily puzzles about London for iPhone, new every midnight and the same for everyone. In pre-release.",
-      link: {
-        label: "londonle.meharpalbasi.com",
-        href: "https://londonle.meharpalbasi.com",
-      },
-    },
-    {
-      title: "Jetstream",
-      techStack: ["iOS", "Live flight data"],
-      description:
-        "A focus app for iPhone and iPad that plays a generated airport tower frequency over lo-fi, with a radar of the live traffic. In pre-release.",
-      link: {
-        label: "meharpalbasi.github.io",
-        href: "https://meharpalbasi.github.io/jetstream-app/",
       },
     },
     {
